@@ -1,0 +1,1 @@
+{"name":"process-spec-lint","version":"0.1.0","type":"module","bin":{"process-spec-lint":"src/cli.js"},"scripts":{"test":"node --test test/"},"license":"MIT"}
